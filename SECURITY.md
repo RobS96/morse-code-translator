@@ -81,7 +81,15 @@ If you still find a security issue:
 3. Include steps to reproduce, the version (`morse --version`) and the
    potential impact.
 
-You should get a first response within a week. Once a fix is released,
-the advisory is published and credited in
-[`CHANGELOG.md`](https://github.com/RobS96/morse-code-translator/blob/main/CHANGELOG.md)
-unless you prefer to remain anonymous.
+What happens next:
+
+* **Acknowledgement** within 7 days.
+* **Assessment** (severity using CVSS v4.0, affected versions) within 14 days.
+* **Fix target**: 30 days for high and critical issues, 90 days otherwise,
+  coordinated with you.
+* **Disclosure**: a GitHub Security Advisory with a CVE identifier for any
+  confirmed vulnerability in a release, crediting you (in the advisory and in
+  [`CHANGELOG.md`](https://github.com/RobS96/morse-code-translator/blob/main/CHANGELOG.md)) unless you prefer
+  otherwise. This follows coordinated vulnerability disclosure as described
+  in ISO/IEC 29147 and CISA's guidance; we will not take legal action against
+  good-faith research that follows this policy.
