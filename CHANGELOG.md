@@ -18,6 +18,9 @@ versioning follows [Semantic Versioning](https://semver.org/).
 - `cargo doc` runs in CI with warnings as errors, private items included.
 - Weekly fuzzing keeps its corpus between runs (GitHub's cache), so each
   run starts where the last one stopped instead of from the seeds.
+- The fuzz job first checks that `fuzz/Cargo.lock` matches `fuzz/Cargo.toml`
+  (`cargo metadata --locked`; cargo-fuzz has no `--locked`), so a stale lock
+  fails the run instead of being re-resolved on the runner.
 - `cargo deny check advisories` runs on a schedule (`advisories.yml`), twice
   a week, so a new RustSec advisory is seen without waiting for a push.
 - Test coverage (lines, regions, functions; cargo-llvm-cov) is measured on
